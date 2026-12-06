@@ -1,0 +1,6 @@
+{
+  "name": "HardStyle KB",
+  "description": "12-tygodniowy system treningu Kettlebell HardStyle z dwupoziomowym timerem, kalkulatorem tonażu i kreatorem planów.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
